@@ -1,5 +1,8 @@
 Welcome to the IDPT wiki page. This wikipedia will get you started with the development work. 
 
+![image](https://user-images.githubusercontent.com/2022919/103443628-831a2700-4c61-11eb-93b5-9f77e15c8f4a.png)
+
+
 # Prerequisite <a name="prerequisite" id="prerequisite"></a> 
 
 1. You need to have `[nodejs](https://nodejs.org/en/)` installed. Any version between 8-latest should work. If you do not have `nodejs` installed, follow their documentation site it get it installed. 
